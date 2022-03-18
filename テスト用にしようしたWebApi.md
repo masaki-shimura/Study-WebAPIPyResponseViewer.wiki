@@ -9,4 +9,5 @@ https://zipcloud.ibsnet.co.jp/doc/api
 
 #### 具体例
 下記の「〇〇〇〇」に任意の郵便番号を記述
-https://zipcloud.ibsnet.co.jp/api/search?zipcode=〇〇〇〇
+
+`https://zipcloud.ibsnet.co.jp/api/search?zipcode=〇〇〇〇`
